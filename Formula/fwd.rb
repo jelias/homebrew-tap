@@ -4,8 +4,8 @@
 class Fwd < Formula
   desc "Port forwarding between a Mac and a remote dev box over one ssh socket"
   homepage "https://github.com/jelias/fwd"
-  url "https://github.com/jelias/fwd/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "e427869bea12376b3e9258fcf721309786ab3da7d3d33187706f7b3a0f23396a"
+  url "https://github.com/jelias/fwd/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "ae619b4f8cb715c5113cc60b93f59304f3b07cb7d25f8d66732328778a5fe7a3"
   license "MIT"
   head "https://github.com/jelias/fwd.git", branch: "main"
 
