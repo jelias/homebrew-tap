@@ -1,2 +1,2 @@
 # homebrew-tap
-Homebrew tap for Jacob Elias
+Homebrew tap for Jay Elias
